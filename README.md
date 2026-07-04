@@ -22,7 +22,7 @@ My background covers account management, business intelligence, advertising oper
 
 I'm learning programming from scratch. While I study, I build personal tools that solve real problems — that's how I learn best. This GitHub is where those projects live.
 
-**Lumo** is the company I'm working toward: SaaS products for small businesses and an AI-automated e-commerce for Korean products. The programming studies feed directly into it.
+**Lumo** is the company I'm working toward: SaaS products for small businesses and an AI-automated e-commerces. The programming studies feed directly into it.
 
 ## Projects
 
